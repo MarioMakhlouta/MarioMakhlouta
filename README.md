@@ -16,29 +16,30 @@ Computer Engineering graduate (BS, University of Balamand — May 2026), now con
 
 * [University of Balamand Projects Repository](https://github.com/MarioMakhlouta/University-of-Balamand)
 
-  * **Delivery System (CSIS215)**: A Java-based delivery management system using OOP principles.
-  * **Scientific Calculator (ELEN202)**: A MATLAB-based scientific calculator for complex mathematical operations.
-  * **Arithmetic Logic Unit (CPEN202)**: A VHDL project for an ALU performing various arithmetic and logic operations using Quartus Prime.
-  * **Temperature Transducer (ELEN303)**: Circuit design using OP-AMPs for temperature sensing, simulated in Multisim.
-  * **GUI Math Game (CPEN220)**: A Python-based GUI application generating random math problems, featuring a timer and score tracker.
-  * **Parking Gate Controller (CPEN213)**: A PIC18 microcontroller-based parking gate controller designed with MPLAB IDE and simulated in Proteus.
-  * **Phone Charger using Diodes (ELEN231)**: A Multisim project to design a phone charger circuit using diodes for voltage regulation.
-  * **Design of a Combinational Lock (CPEN309)**: FPGA-based combinational lock design using Quartus Prime, implementing a combination sequence recognition system.
-  * **Bitonic Sorting (CPEN313)**: FPGA project using SystemVerilog to implement a parallel Bitonic Sort algorithm for 16-bit unsigned numbers with configurable input sizes.
-  * **Lifeblood Database (CSIS270)**: A comprehensive database project using MariaDB, SQL, and MS Access to manage blood donation records, reports, and forms.
-  * **Linux Privilege Escalation (CPEN341)**: Enumeration and exploitation of misconfigurations and SUID binaries in Linux/Unix systems.
-  * **Microwave Timer System – PIC18F45K22 (CPEN305)**: Embedded system implementing keypad input, timers, interrupts, and display control.
-  * **PLC-Based Industrial Automation System (CPEN307)**: Machine control using ladder logic, sensors, and actuators in an industrial automation context.
-  * **OWASP Juice Shop Security Assessment (CPEN310)**: Web application reconnaissance and vulnerability analysis following OWASP Top 10.
-  * **SSB-AM Communication System (ELEN341)**: Simulation and analysis of a Single Sideband AM communication system using MATLAB/Simulink.
-  * **Pipelined Mini RISC-V Processor (CPEN314)**: Design of a pipelined processor implementing IF, ID, EX/MEM, and WB stages with hazard handling.
-  * **Transfer Learning in AI (CPEN349)**: Research project for AI for Engineers exploring transfer learning with pre-trained deep learning models on new downstream tasks.
-  * **Secure Multi-threaded Banking System (CSIS221)**: Operating Systems project implementing concurrent banking transactions with mutexes/semaphores to prevent race conditions.
-  * **Pulse Code Modulation – Simulink (ELEN306)**: Telecommunications Lab project simulating the PCM pipeline (sampling, quantization, encoding, reconstruction) in Simulink.
+  * **[Delivery System (CSIS215)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CSIS215-Delivery-System)**: A Java-based delivery management system using OOP principles.
+  * **[Scientific Calculator (ELEN202)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN202-Scientific-Calculator)**: A MATLAB-based scientific calculator for complex mathematical operations.
+  * **[Arithmetic Logic Unit (CPEN202)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN202-ALU)**: A VHDL project for an ALU performing various arithmetic and logic operations using Quartus Prime.
+  * **[Temperature Transducer (ELEN303)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN303-Temperature-Transducer)**: Circuit design using OP-AMPs for temperature sensing, simulated in Multisim.
+  * **[GUI Math Game (CPEN220)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN220-GUI-Math-Game)**: A Python-based GUI application generating random math problems, featuring a timer and score tracker.
+  * **[Parking Gate Controller (CPEN213)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN213-Parking-Gate-Controller)**: A PIC18 microcontroller-based parking gate controller designed with MPLAB IDE and simulated in Proteus.
+  * **[Phone Charger using Diodes (ELEN231)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN231-Phone-Charger)**: A Multisim project to design a phone charger circuit using diodes for voltage regulation.
+  * **[Design of a Combinational Lock (CPEN309)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN309-Combinational-Lock)**: FPGA-based combinational lock design using Quartus Prime, implementing a combination sequence recognition system.
+  * **[Bitonic Sorting (CPEN313)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN313-Bitonic-Sorting)**: FPGA project using SystemVerilog to implement a parallel Bitonic Sort algorithm for 16-bit unsigned numbers with configurable input sizes.
+  * **[Lifeblood Database (CSIS270)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CSIS270-Lifeblood-Database)**: A comprehensive database project using MariaDB, SQL, and MS Access to manage blood donation records, reports, and forms.
+  * **[Linux Privilege Escalation (CPEN341)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN341-Privilege-Escalation)**: Enumeration and exploitation of misconfigurations and SUID binaries in Linux/Unix systems.
+  * **[Microwave Timer System – PIC18F45K22 (CPEN305)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN305-Microwave-Timer)**: Embedded system implementing keypad input, timers, interrupts, and display control.
+  * **[PLC-Based Industrial Automation System (CPEN307)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN307-PLC-Automation)**: Machine control using ladder logic, sensors, and actuators in an industrial automation context.
+  * **[OWASP Juice Shop Security Assessment (CPEN310)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN310-OWASP-Juice-Shop)**: Web application reconnaissance and vulnerability analysis following OWASP Top 10.
+  * **[SSB-AM Communication System (ELEN341)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN341-SSB-AM-Communication)**: Simulation and analysis of a Single Sideband AM communication system using MATLAB/Simulink.
+  * **[Pipelined Mini RISC-V Processor (CPEN314)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN314-RISC-V-Processor)**: Design of a pipelined processor implementing IF, ID, EX/MEM, and WB stages with hazard handling.
+  * **[Transfer Learning in AI (CPEN349)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN349-Transfer-Learning)**: Research project for AI for Engineers exploring transfer learning with pre-trained deep learning models on new downstream tasks.
+  * **[Secure Multi-threaded Banking System (CSIS221)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CSIS221-Banking-System)**: Operating Systems project implementing concurrent banking transactions with mutexes/semaphores to prevent race conditions.
+  * **[Pulse Code Modulation – Simulink (ELEN306)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN306-PCM)**: Telecommunications Lab project simulating the PCM pipeline (sampling, quantization, encoding, reconstruction) in Simulink.
+  * **HushLens — AI Sign-Language Interpreter & Hearing-Aid Device (ELCP392)** *(private — university code)*: BS Senior Design capstone. Wearable real-time ASL recognition device using Python, TensorFlow, ESP32, Raspberry Pi, and Signal Processing. Two-way communication for hearing-impaired users.
 
 ### BE Track — Fall 2026–2027
 
-  * **[BRIAN 2.0 — Autonomous Campus Delivery Robot (GENG490)](https://github.com/MarioMakhlouta/BRIAN-2.0)** *(private)*: ROS2 Jazzy + Nav2 on Raspberry Pi 5, RPLidar A1. Phase 1: ≈6 cm localization error over 7.4 m. Phase 2: hybrid A*+PRM planner, 25% faster than NavFn (8.1 ms vs 10.8 ms median over 122 trips).
+  * **BRIAN 2.0 — Autonomous Campus Delivery Robot (GENG490)** *(private — university code)*: ROS2 Jazzy + Nav2 on Raspberry Pi 5, RPLidar A1. Phase 1: ≈6 cm localization error over 7.4 m. Phase 2: hybrid A*+PRM planner, 25% faster than NavFn (8.1 ms vs 10.8 ms median over 122 trips).
   * **[ChefGuard — Kitchen PPE Detection (CPEN426)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN426-ChefGuard)**: ResNet18 transfer learning (PyTorch) trained on ~20 images augmented to 150 samples. Face recognition identifies violators; Twilio SMS/email alerts on detection.
   * **[Wide-Range Frequency Meter — STM32 (CPEN452)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN452-Frequency-Meter)**: Bare-metal C on STM32 NUCLEO-F401RE, 0.011 Hz to 25 MHz at ±2% accuracy. Zero HAL, zero floating-point, 481 PC unit tests.
   * **[Hadoop MapReduce on Google Cloud (CPEN448)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN448-Hadoop-MapReduce)**: Word-count + TF-IDF pipeline on Google Cloud Dataproc (HDFS/YARN), speedup and efficiency benchmarking across node counts.
