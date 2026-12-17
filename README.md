@@ -36,6 +36,15 @@ Computer Engineering graduate (BS, University of Balamand — May 2026), now con
   * **Secure Multi-threaded Banking System (CSIS221)**: Operating Systems project implementing concurrent banking transactions with mutexes/semaphores to prevent race conditions.
   * **Pulse Code Modulation – Simulink (ELEN306)**: Telecommunications Lab project simulating the PCM pipeline (sampling, quantization, encoding, reconstruction) in Simulink.
 
+### BE Track — Fall 2026–2027
+
+  * **[BRIAN 2.0 — Autonomous Campus Delivery Robot (GENG490)](https://github.com/MarioMakhlouta/BRIAN-2.0)** *(private)*: ROS2 Jazzy + Nav2 on Raspberry Pi 5, RPLidar A1. Phase 1: ≈6 cm localization error over 7.4 m. Phase 2: hybrid A*+PRM planner, 25% faster than NavFn (8.1 ms vs 10.8 ms median over 122 trips).
+  * **[ChefGuard — Kitchen PPE Detection (CPEN426)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN426-ChefGuard)**: ResNet18 transfer learning (PyTorch) trained on ~20 images augmented to 150 samples. Face recognition identifies violators; Twilio SMS/email alerts on detection.
+  * **[Wide-Range Frequency Meter — STM32 (CPEN452)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN452-Frequency-Meter)**: Bare-metal C on STM32 NUCLEO-F401RE, 0.011 Hz to 25 MHz at ±2% accuracy. Zero HAL, zero floating-point, 481 PC unit tests.
+  * **[Hadoop MapReduce on Google Cloud (CPEN448)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/CPEN448-Hadoop-MapReduce)**: Word-count + TF-IDF pipeline on Google Cloud Dataproc (HDFS/YARN), speedup and efficiency benchmarking across node counts.
+  * **[Optimization Theory Assignments (ELEN401)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN401-Optimization)**: MATLAB — gradient descent, steepest descent (golden section), Newton's method, Rosenbrock benchmark, branch-and-bound.
+  * **[Fuzzy Logic Control Assignments (ELEN527)](https://github.com/MarioMakhlouta/University-of-Balamand/tree/main/ELEN527-Fuzzy-Logic)**: MATLAB Mamdani FIS — aircraft landing controller, obstacle avoidance, truck backer-upper.
+
 ---
 
 ## 42 Beirut Cursus *(2024 – August 2026 · Completed Milestone 4)*
